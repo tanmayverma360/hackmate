@@ -1,0 +1,47 @@
+export const mockProfiles = [
+  {
+    id: 1,
+    name: "Aarav Sharma",
+    location: "Bhubaneswar, IN",
+    experience: "Intermediate",
+    role: "Developer",
+    availability: "Weekend",
+    skills: ["React", "Node.js", "MongoDB", "Web"],
+  },
+  {
+    id: 2,
+    name: "Riya Verma",
+    location: "Delhi, IN",
+    experience: "Advanced",
+    role: "Designer",
+    availability: "Full-time",
+    skills: ["Figma", "UI/UX", "Design", "Web"],
+  },
+  {
+    id: 3,
+    name: "Vikram Singh",
+    location: "Hyderabad, IN",
+    experience: "Expert",
+    role: "AI Engineer",
+    availability: "Evenings",
+    skills: ["Python", "ML", "LLMs", "AI"],
+  },
+  {
+    id: 4,
+    name: "Aditya Das",
+    location: "Kolkata, IN",
+    experience: "Intermediate",
+    role: "IoT Developer",
+    availability: "Nights",
+    skills: ["Arduino", "Sensors", "C++", "IoT"],
+  },
+  {
+    id: 5,
+    name: "Sara Khan",
+    location: "Pune, IN",
+    experience: "Advanced",
+    role: "Blockchain Dev",
+    availability: "Full-time",
+    skills: ["Solidity", "Web3", "Smart Contracts", "Blockchain"],
+  }
+];

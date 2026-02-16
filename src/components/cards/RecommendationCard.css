@@ -1,0 +1,324 @@
+/* Recommendation Card Styles */
+
+.recommendation-card {
+  background: var(--card-bg);
+  backdrop-filter: blur(16px);
+  border: 1px solid var(--border-soft);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+
+.recommendation-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--accent), transparent);
+  opacity: 0.4;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+}
+
+.recommendation-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-glow), 0 12px 32px rgba(0, 0, 0, 0.4);
+}
+
+.recommendation-card:hover::before {
+  opacity: 1;
+}
+
+/* Card Header */
+.rec-header {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  margin-bottom: 20px;
+}
+
+/* Avatar with glow */
+.rec-avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+  border: 3px solid var(--accent);
+  box-shadow: 0 0 18px rgba(0, 255, 150, 0.25);
+  transition: box-shadow 0.3s ease;
+}
+
+.recommendation-card:hover .rec-avatar {
+  box-shadow: 0 0 28px rgba(0, 255, 150, 0.4);
+}
+
+.rec-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.rec-name {
+  margin: 0 0 4px 0;
+  font-weight: 700;
+  font-size: 17px;
+  color: var(--text-primary);
+}
+
+.rec-role {
+  margin: 0 0 10px 0;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.rec-experience-badge {
+  display: inline-block;
+  font-size: 11px;
+  padding: 4px 12px;
+  background: var(--accent-soft);
+  border-radius: 999px;
+  color: var(--accent);
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+/* Circular Match Score */
+.match-score-circle {
+  position: relative;
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  background: radial-gradient(circle, rgba(0, 255, 150, 0.06), transparent);
+}
+
+.match-score-svg {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+}
+
+.match-score-text {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.match-score-value {
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.match-score-label {
+  font-size: 10px;
+  color: var(--text-muted);
+  margin-top: 3px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 500;
+}
+
+/* Skill overlap section */
+.rec-skill-overlap {
+  margin-bottom: 16px;
+  padding: 12px 14px;
+  border-radius: var(--radius-md);
+}
+
+.rec-skill-overlap-label {
+  margin: 0 0 8px 0;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.rec-skill-overlap-tags {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.rec-skill-tag {
+  font-size: 10px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-weight: 600;
+}
+
+/* All Skills */
+.rec-skills {
+  margin-bottom: 16px;
+}
+
+.rec-skills-label {
+  margin: 0 0 8px 0;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.rec-skills-tags {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.rec-skills-tags span {
+  font-size: 11px;
+  padding: 4px 10px;
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 999px;
+  color: var(--text-muted);
+}
+
+/* Why You Match section */
+.rec-divider {
+  height: 1px;
+  border: none;
+  background: linear-gradient(90deg, transparent, var(--border-soft), transparent);
+  margin: 4px 0 16px;
+}
+
+.rec-why-match {
+  margin-bottom: 16px;
+}
+
+.rec-why-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.rec-why-title {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+}
+
+.rec-reason {
+  font-size: 12px;
+  color: var(--text-muted);
+  padding: 6px 0 6px 14px;
+  border-left: 2px solid;
+  line-height: 1.5;
+  transition: padding-left 0.2s ease;
+}
+
+.rec-reason:hover {
+  padding-left: 18px;
+}
+
+.rec-reasons-more {
+  font-size: 11px;
+  color: var(--text-muted);
+  opacity: 0.7;
+  margin-top: 4px;
+}
+
+/* Availability */
+.rec-availability {
+  padding: 10px 0;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.rec-availability strong {
+  font-weight: 600;
+}
+
+/* Actions */
+.rec-actions {
+  display: flex;
+  gap: 8px;
+  padding-top: 16px;
+}
+
+.rec-actions::before {
+  content: '';
+  position: absolute;
+  left: 24px;
+  right: 24px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--border-soft), transparent);
+  transform: translateY(-16px);
+}
+
+.rec-invite-btn {
+  flex: 1;
+  padding: 10px 14px;
+  border: none;
+  border-radius: var(--radius-md);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.rec-invite-btn:hover {
+  transform: translateY(-2px);
+}
+
+.rec-msg-btn {
+  padding: 10px 14px;
+  background: var(--accent-soft);
+  border: 1px solid var(--border-soft);
+  border-radius: var(--radius-md);
+  color: var(--accent);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.rec-msg-btn:hover {
+  background: rgba(0, 255, 150, 0.15);
+  border-color: var(--accent);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .recommendation-card {
+    padding: 16px;
+  }
+
+  .rec-avatar {
+    width: 60px;
+    height: 60px;
+  }
+
+  .match-score-circle {
+    width: 70px;
+    height: 70px;
+  }
+
+  .match-score-value {
+    font-size: 18px;
+  }
+
+  .rec-actions {
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,23 @@
+:root{
+  --bg: #062414;
+  --bg2:#041b0f;
+  --card:#0a2f1c;
+  --text:#e9fff3;
+  --muted:#a7d8bd;
+  --accent:#17ff7a;
+  --accent2:#00d664;
+  --border: rgba(23,255,122,0.15);
+  --shadow: 0 10px 30px rgba(0,0,0,0.5);
+
+  /* Design tokens */
+  --bg-primary: #071a13;
+  --bg-secondary: #0b2a1f;
+  --card-bg: rgba(16, 48, 36, 0.6);
+  --border-soft: rgba(0, 255, 150, 0.15);
+  --accent-soft: rgba(0, 255, 150, 0.2);
+  --text-primary: #f4fff9;
+  --text-muted: #9fdcc3;
+  --radius-lg: 18px;
+  --radius-md: 12px;
+  --shadow-glow: 0 0 20px rgba(0, 255, 150, 0.2);
+}
